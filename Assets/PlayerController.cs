@@ -97,9 +97,8 @@ public class HybridPlayerController : MonoBehaviour
         HandleVisualRotation();
 
         // Feed speed into the scarf so it streams back at high speed / droops at low speed
-        ScarfAnimator scarf = GetComponentInChildren<ScarfAnimator>();
         if (scarf != null)
-    scarf.speedFactor = Mathf.InverseLerp(baseSpeed, maxSpeed, rb.velocity.magnitude);
+            scarf.speedFactor = Mathf.InverseLerp(baseSpeed, maxSpeed, rb.velocity.magnitude);
     }
 
     void FixedUpdate()
